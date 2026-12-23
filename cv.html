@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Elham Baharian, CV</title>
+<meta name="description" content="The CV of Elham Baharian, UX/UI and Product Designer, step by step.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* day or night before the page is drawn: your last choice, or what your device uses */
+{ let m; try { m = localStorage.getItem('mode'); } catch {} document.documentElement.dataset.mode = m || (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day'); }</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top" data-page="cv">
+<header class="pill"></header>
+<main>
+  <section class="cv-top"><h1 data-t="cv_title"></h1><p data-h="ab_p1"></p></section>
+  <section class="way" id="way">
+    <svg id="line" aria-hidden="true"><path class="base"></path><path class="ink"></path><circle r="13"></circle></svg>
+    <ol id="stops"></ol>
+  </section>
+  <p class="pdf"><a class="link" id="pdf" target="_blank" rel="noopener" data-t="pdf"></a></p>
+  <section class="contact" id="contact"></section>
+</main>
+<script src="content.js"></script>
+<script src="shared.js"></script>
+<script src="cv.js"></script>
+</body>
+</html>
